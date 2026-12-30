@@ -1,0 +1,269 @@
+{
+  "users": [
+    {
+      "name": "VELPRASATH",
+      "email": "velprasath2008@gmail.com",
+      "password": "1234",
+      "id": "OgtIJ_fznjs"
+    }
+  ],
+  "products": [
+    {
+      "id": "1",
+      "name": "Apple",
+      "category": "Fruits",
+      "price": 180,
+      "unit": "1 kg",
+      "stock": 32,
+      "description": "Crisp and naturally sweet apples, selected fresh for your family.",
+      "image": "https://images.unsplash.com/photo-1560806887-1e4cd0b6cbd6?auto=format&fit=crop&w=720&q=80"
+    },
+    {
+      "id": "2",
+      "name": "Banana",
+      "category": "Fruits",
+      "price": 60,
+      "unit": "1 dozen",
+      "stock": 45,
+      "description": "Ripe and energy-rich bananas, perfect for a quick snack.",
+      "image": "https://images.unsplash.com/photo-1571771894821-ce9b6c11b08e?auto=format&fit=crop&w=720&q=80"
+    },
+    {
+      "id": "3",
+      "name": "Orange",
+      "category": "Fruits",
+      "price": 120,
+      "unit": "1 kg",
+      "stock": 28,
+      "description": "Juicy oranges packed with a bright citrus flavour.",
+      "image": "https://images.unsplash.com/photo-1547514701-42782101795e?auto=format&fit=crop&w=720&q=80"
+    },
+    {
+      "id": "4",
+      "name": "Tomato",
+      "category": "Vegetables",
+      "price": 40,
+      "unit": "1 kg",
+      "stock": 38,
+      "description": "Fresh red tomatoes for everyday cooking and salads.",
+      "image": "https://images.unsplash.com/photo-1546094096-0df4bcaaa337?auto=format&fit=crop&w=720&q=80"
+    },
+    {
+      "id": "5",
+      "name": "Carrot",
+      "category": "Vegetables",
+      "price": 55,
+      "unit": "500 g",
+      "stock": 30,
+      "description": "Crunchy carrots with a naturally sweet taste.",
+      "image": "https://images.unsplash.com/photo-1445282768818-728615cc910a?auto=format&fit=crop&w=720&q=80"
+    },
+    {
+      "id": "6",
+      "name": "Potato",
+      "category": "Vegetables",
+      "price": 35,
+      "unit": "1 kg",
+      "stock": 50,
+      "description": "Versatile farm-fresh potatoes for all your favourite dishes.",
+      "image": "https://images.unsplash.com/photo-1518977676601-b53f82aba655?auto=format&fit=crop&w=720&q=80"
+    },
+    {
+      "id": "7",
+      "name": "Milk",
+      "category": "Dairy Products",
+      "price": 32,
+      "unit": "500 ml",
+      "stock": 25,
+      "description": "Smooth and wholesome toned milk for everyday goodness.",
+      "image": "https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=720&q=80"
+    },
+    {
+      "id": "8",
+      "name": "Curd",
+      "category": "Dairy Products",
+      "price": 45,
+      "unit": "400 g",
+      "stock": 22,
+      "description": "Creamy set curd made for meals, snacks and recipes.",
+      "image": "https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=720&q=80"
+    },
+    {
+      "id": "9",
+      "name": "Butter",
+      "category": "Dairy Products",
+      "price": 58,
+      "unit": "100 g",
+      "stock": 18,
+      "description": "Rich and creamy butter for toast and home cooking.",
+      "image": "https://images.unsplash.com/photo-1589985270826-4b7bb135bc9d?auto=format&fit=crop&w=720&q=80"
+    },
+    {
+      "id": "10",
+      "name": "Basmati Rice",
+      "category": "Rice and Grains",
+      "price": 145,
+      "unit": "1 kg",
+      "stock": 36,
+      "description": "Long-grain aromatic basmati rice for fragrant meals.",
+      "image": "https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=720&q=80"
+    },
+    {
+      "id": "11",
+      "name": "Wheat Flour",
+      "category": "Rice and Grains",
+      "price": 55,
+      "unit": "1 kg",
+      "stock": 40,
+      "description": "Finely milled whole wheat flour for soft rotis.",
+      "image": "https://images.unsplash.com/photo-1627485937980-221c88ac04f9?auto=format&fit=crop&w=720&q=80"
+    },
+    {
+      "id": "12",
+      "name": "Toor Dal",
+      "category": "Rice and Grains",
+      "price": 135,
+      "unit": "1 kg",
+      "stock": 24,
+      "description": "Protein-rich toor dal for comforting everyday meals.",
+      "image": "https://images.unsplash.com/photo-1515543904379-3d757afe72e4?auto=format&fit=crop&w=720&q=80"
+    },
+    {
+      "id": "13",
+      "name": "Potato Chips",
+      "category": "Snacks",
+      "price": 30,
+      "unit": "1 packet",
+      "stock": 60,
+      "description": "Lightly salted, crisp potato chips for snack time.",
+      "image": "https://images.unsplash.com/photo-1566478989037-eec170784d0b?auto=format&fit=crop&w=720&q=80"
+    },
+    {
+      "id": "14",
+      "name": "Chocolate Cookies",
+      "category": "Snacks",
+      "price": 45,
+      "unit": "200 g",
+      "stock": 34,
+      "description": "Crunchy chocolate cookies baked for a sweet break.",
+      "image": "https://images.unsplash.com/photo-1499636136210-6f4ee915583e?auto=format&fit=crop&w=720&q=80"
+    },
+    {
+      "id": "15",
+      "name": "Roasted Peanuts",
+      "category": "Snacks",
+      "price": 40,
+      "unit": "200 g",
+      "stock": 27,
+      "description": "Roasted peanuts with a satisfying crunch.",
+      "image": "https://images.unsplash.com/photo-1567892737950-30c4db37cd89?auto=format&fit=crop&w=720&q=80"
+    },
+    {
+      "id": "16",
+      "name": "Orange Juice",
+      "category": "Beverages",
+      "price": 85,
+      "unit": "1 litre",
+      "stock": 20,
+      "description": "Refreshing orange drink with a sunny citrus taste.",
+      "image": "https://images.unsplash.com/photo-1600271886742-f049cd451bba?auto=format&fit=crop&w=720&q=80"
+    },
+    {
+      "id": "17",
+      "name": "Tea Powder",
+      "category": "Beverages",
+      "price": 120,
+      "unit": "250 g",
+      "stock": 31,
+      "description": "A full-bodied tea blend for a warming cup.",
+      "image": "https://images.unsplash.com/photo-1597318181409-cf64d0b5d8a2?auto=format&fit=crop&w=720&q=80"
+    },
+    {
+      "id": "18",
+      "name": "Coffee Powder",
+      "category": "Beverages",
+      "price": 165,
+      "unit": "200 g",
+      "stock": 19,
+      "description": "Aromatic coffee powder for a smooth, rich brew.",
+      "image": "https://images.unsplash.com/photo-1559525839-b184a4d698c7?auto=format&fit=crop&w=720&q=80"
+    },
+    {
+      "id": "19",
+      "name": "Dishwash Liquid",
+      "category": "Household Essentials",
+      "price": 99,
+      "unit": "500 ml",
+      "stock": 21,
+      "description": "Effective dishwash liquid for clean, sparkling utensils.",
+      "image": "https://images.unsplash.com/photo-1583947215259-38e31be8751f?auto=format&fit=crop&w=720&q=80"
+    },
+    {
+      "id": "20",
+      "name": "Detergent Powder",
+      "category": "Household Essentials",
+      "price": 110,
+      "unit": "1 kg",
+      "stock": 17,
+      "description": "Everyday laundry powder for a fresh, clean wash.",
+      "image": "https://images.unsplash.com/photo-1626806787461-102c1bfaaea1?auto=format&fit=crop&w=720&q=80"
+    },
+    {
+      "id": "21",
+      "name": "Bath Soap",
+      "category": "Household Essentials",
+      "price": 42,
+      "unit": "1 packet",
+      "stock": 44,
+      "description": "Gentle everyday bathing soap with a fresh fragrance.",
+      "image": "https://images.unsplash.com/photo-1600857544200-b2f666a9a2ec?auto=format&fit=crop&w=720&q=80"
+    }
+  ],
+  "orders": [
+    {
+      "customerName": "Demo Shopper",
+      "mobile": "9999999999",
+      "address": "12 Green Street, Sample City - 600001",
+      "products": [
+        {
+          "id": "1",
+          "name": "Apple",
+          "quantity": 3,
+          "price": 180
+        }
+      ],
+      "subtotal": 540,
+      "delivery": 0,
+      "total": 540,
+      "status": "Processing",
+      "date": "29/12/2026",
+      "id": "p5zEPk7xuXM"
+    },
+    {
+      "customerName": "VELPRASATH",
+      "mobile": "6383175292",
+      "address": "71/1,MARIAMMAN KOVIL STREET, KONGAMPALAYAM, ERODE - 638102",
+      "products": [
+        {
+          "id": "2",
+          "name": "Banana",
+          "quantity": 1,
+          "price": 60
+        },
+        {
+          "id": "7",
+          "name": "Milk",
+          "quantity": 1,
+          "price": 32
+        }
+      ],
+      "subtotal": 92,
+      "delivery": 40,
+      "total": 132,
+      "status": "Placed",
+      "date": "30/12/2026",
+      "id": "pGO3a_C17Zs"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
